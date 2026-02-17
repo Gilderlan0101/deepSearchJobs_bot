@@ -1,0 +1,318 @@
+{
+  "personal": {
+    "name": "Your Full Name",
+    "email": "your.email@example.com",
+    "phone": "(00) 00000-0000",
+    "location": "City, State, Country",
+    "github": "https://github.com/yourusername",
+    "portfolio": "https://yourportfolio.com",
+    "linkedin": "https://linkedin.com/in/yourprofile",
+    "website": "https://yourwebsite.com"
+  },
+  
+  "professional": {
+    "title": "Your Professional Title",
+    "experience_level": "Junior",
+    "years_experience": 0,
+    "availability": ["CLT", "PJ", "Freelance"],
+    "work_model": ["remote", "hybrid", "onsite"],
+    "notice_period": "immediate"
+  },
+  
+  "tech_stack": {
+    "backend": ["Python", "FastAPI", "Flask", "Django", "Node.js"],
+    "frontend": ["JavaScript", "HTML5", "CSS3", "React", "Vue.js"],
+    "databases": ["SQLite", "PostgreSQL", "MySQL", "MongoDB"],
+    "devops": ["Git", "GitHub Actions", "Docker", "AWS"],
+    "testing": ["pytest", "unittest", "Jest"],
+    "tools": ["Linux", "Ubuntu", "Poetry", "npm", "Postman"]
+  },
+  
+  "projects": [
+    {
+      "name": "Project Name 1",
+      "description": "Brief description of your project",
+      "technologies": ["Tech1", "Tech2", "Tech3"],
+      "highlights": [
+        "Key feature or achievement 1",
+        "Key feature or achievement 2",
+        "Key feature or achievement 3"
+      ],
+      "duration_months": 3,
+      "year": 2024,
+      "github": "https://github.com/yourusername/project1",
+      "live_demo": "https://project1-demo.com"
+    },
+    {
+      "name": "Project Name 2",
+      "description": "Brief description of your second project",
+      "technologies": ["Tech1", "Tech2", "Tech3"],
+      "highlights": [
+        "Key feature or achievement 1",
+        "Key feature or achievement 2"
+      ],
+      "year": 2024,
+      "github": "https://github.com/yourusername/project2"
+    },
+    {
+      "name": "Project Name 3",
+      "description": "Brief description of your third project",
+      "technologies": ["Tech1", "Tech2", "Tech3"],
+      "highlights": [
+        "Key feature or achievement 1",
+        "Key feature or achievement 2",
+        "Key feature or achievement 3",
+        "Key feature or achievement 4"
+      ],
+      "year": 2023
+    }
+  ],
+  
+  "education": [
+    {
+      "institution": "University or Platform Name",
+      "course": "Course Name",
+      "period": "2022-2023",
+      "status": "completed",
+      "certificate": "https://link-to-certificate.com"
+    },
+    {
+      "institution": "Online Learning Platform",
+      "course": "Course Name",
+      "instructor": "Instructor Name",
+      "year": 2023
+    }
+  ],
+  
+  "languages": [
+    {
+      "language": "Portuguese",
+      "level": "native"
+    },
+    {
+      "language": "English",
+      "level": "technical"
+    },
+    {
+      "language": "Spanish",
+      "level": "basic"
+    }
+  ],
+  
+  "certifications": [
+    {
+      "name": "Certification Name",
+      "issuer": "Issuing Organization",
+      "year": 2023,
+      "link": "https://link-to-certificate.com"
+    }
+  ],
+  
+  "differentials": [
+    "Differential 1 - e.g., Modular architecture",
+    "Differential 2 - e.g., Product mindset",
+    "Differential 3 - e.g., Clean code",
+    "Differential 4 - e.g., Fast learning"
+  ],
+  
+  "preferences": {
+    "job_types": ["Junior", "Entry Level", "Junior+", "Trainee"],
+    "positions": [
+      "Backend Developer",
+      "Full Stack Developer",
+      "Junior Python Developer",
+      "API Developer",
+      "Software Engineer"
+    ],
+    "company_types": ["Startup", "SaaS", "Tech Company", "Product Company", "Agency"],
+    "salary_expectation": {
+      "CLT": "R$ X.XXX - R$ X.XXX",
+      "PJ": "R$ X.XXX - R$ X.XXX",
+      "negotiable": true
+    },
+    "benefits": ["VR", "VA", "Health Insurance", "Gym Pass"]
+  },
+  
+  "apis": {
+    "telegram": {
+      "enabled": false,
+      "token": "YOUR_TELEGRAM_BOT_TOKEN",
+      "chat_id": "YOUR_CHAT_ID"
+    },
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "email": "your-email@gmail.com",
+      "password": "your-app-password"
+    },
+    "github": {
+      "token": "YOUR_GITHUB_TOKEN"
+    },
+    "whatsapp": {
+      "enabled": false,
+      "api_key": "YOUR_WHATSAPP_API_KEY",
+      "phone_number_id": "YOUR_PHONE_NUMBER_ID"
+    }
+  },
+  
+  "job_sources": {
+    "programathor": {
+      "enabled": true,
+      "url": "https://api.programathor.com.br/jobs",
+      "params": {
+        "page": 1
+      },
+      "headers": {
+        "User-Agent": "Mozilla/5.0"
+      }
+    },
+    "remotar": {
+      "enabled": true,
+      "url": "https://remotar.com.br/api/vagas",
+      "params": {
+        "page": 1,
+        "limit": 50,
+        "keywords": "python junior"
+      }
+    },
+    "github_issues": {
+      "enabled": true,
+      "url": "https://api.github.com/search/issues",
+      "query": "label:hiring junior python",
+      "sort": "created",
+      "order": "desc"
+    },
+    "linkedin": {
+      "enabled": false,
+      "rss_feeds": [
+        "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=python%20junior&location=Brasil",
+        "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=desenvolvedor%20junior&location=Brasil"
+      ],
+      "search_queries": [
+        "python junior remoto",
+        "desenvolvedor junior python",
+        "backend junior"
+      ]
+    },
+    "stackoverflow": {
+      "enabled": false,
+      "url": "https://stackoverflow.com/jobs/feed",
+      "tags": ["python", "junior", "remote"]
+    },
+    "geekhunter": {
+      "enabled": false,
+      "url": "https://api.geekhunter.com.br/vagas",
+      "params": {
+        "tecnologias": "python",
+        "nivel": "junior"
+      }
+    }
+  },
+  
+  "filters": {
+    "keywords": [
+      "python", "fastapi", "flask", "django", "javascript",
+      "junior", "jr", "entry", "remoto", "remote", "home office",
+      "backend", "full stack", "api", "rest"
+    ],
+    "exclude_keywords": [
+      "senior", "pleno", "sênior", "5+ years", "10+ years",
+      "coordenador", "lider", "lead", "manager", "diretor"
+    ],
+    "required_techs": ["python"],
+    "minimum_score": 30,
+    "max_age_days": 7
+  },
+  
+  "scoring": {
+    "weights": {
+      "tech_match": 30,
+      "title_match": 20,
+      "junior_level": 20,
+      "remote": 15,
+      "recent": 10,
+      "company_match": 5
+    },
+    "tech_boost": {
+      "python": 10,
+      "fastapi": 15,
+      "flask": 10,
+      "javascript": 5
+    },
+    "title_boost": {
+      "junior": 20,
+      "jr": 20,
+      "trainee": 15,
+      "estágio": 10
+    }
+  },
+  
+  "application": {
+    "cover_letter_template": "Templates/cover_letter.md",
+    "resume_file": "Resumes/resume.pdf",
+    "auto_apply": false,
+    "max_applications_per_day": 5,
+    "track_applications": true,
+    "applications_file": "Data/applications.csv",
+    "custom_messages": {
+      "initial": "Hello! I'm interested in the position...",
+      "follow_up": "I would like to follow up on my application...",
+      "thank_you": "Thank you for the opportunity..."
+    }
+  },
+  
+  "schedule": {
+    "check_interval_minutes": 60,
+    "active_hours_start": 8,
+    "active_hours_end": 22,
+    "timezone": "America/Sao_Paulo",
+    "run_on_weekends": false,
+    "daily_report_time": "09:00"
+  },
+  
+  "notification": {
+    "channels": ["console", "telegram", "email"],
+    "notify_on": {
+      "new_jobs": true,
+      "applications": true,
+      "errors": true,
+      "daily_summary": true
+    }
+  },
+  
+  "storage": {
+    "jobs_file": "Data/jobs.json",
+    "applied_jobs_file": "Data/applied.json",
+    "rejected_jobs_file": "Data/rejected.json",
+    "logs_folder": "Logs",
+    "backup_folder": "Backups"
+  },
+  
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "Logs/bot.log",
+    "max_size_mb": 10,
+    "backup_count": 5
+  },
+  
+  "user_agents": [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36"
+  ],
+  
+  "proxy": {
+    "enabled": false,
+    "url": "http://proxy-server:port",
+    "username": "",
+    "password": ""
+  },
+  
+  "rate_limiting": {
+    "requests_per_minute": 30,
+    "requests_per_hour": 500,
+    "delay_between_requests": 2
+  }
+}
